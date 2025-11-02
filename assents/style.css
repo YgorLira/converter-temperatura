@@ -1,0 +1,99 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+    background-color:#f1aa6f;
+    border-radius: 10px;
+
+}
+
+.geral{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e4e9ed;
+    height: 100vh;
+    width: 100vw;
+    text-align: center;
+    background-image: linear-gradient(to bottom right, rgb(82, 82, 82), #e4e9ed);
+}
+
+.comeco{
+    box-shadow: #29304b 8px 10px;
+    padding: 3px;
+    background-color: black;
+    border-radius: 5px;
+
+}
+
+.titulo{
+    padding-top: 1.28rem;
+    margin-bottom: 2rem;
+    font-style: italic;
+    color: black;
+    text-shadow: 1px 1px white;
+    font-size: xx-large;
+}
+
+.aviso{
+    margin-bottom: 1.25rem;
+    color: black;
+    font-size: large;
+    font-style: oblique;
+}
+
+label{
+    font-size: large;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: oblique;
+    font-variant: unset;
+    margin-top: 10px;
+}
+.input{
+    font-size: large;
+    margin-bottom: 20px;
+    border-radius: 80px;
+    border-style: solid;
+    border-color: #032539;
+}
+
+#p1, #p2{
+    font-size: large;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: oblique;
+    font-variant: unset;
+}
+
+#temp1, #temp2{
+    padding: 3px 70px 3px 70px;
+    margin: 1rem 0rem 2rem 0rem;
+    border-style: solid;
+    border-color: #032539;
+    font-size: medium;
+    font-style: italic;
+    font-variant: initial;
+    
+}
+
+.btn{
+    margin-top: 15px;
+    margin-bottom: 20px;
+    border-style:solid;
+    border-color: #032539;
+    border-spacing: 1000rem ;
+    font-size: large;
+    font-variant: small-caps;
+    font-style:inherit;
+    cursor: pointer;
+}
+
+
+.subtitulo{
+    padding-bottom: 3rem;
+    padding-top: 15px;
+    text-transform: none;
+    color: black;
+    outline-style: hidden;
+}

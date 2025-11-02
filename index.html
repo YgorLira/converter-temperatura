@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br-">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assents/style.css">
+    <script src="./js/script.js"></script>
+    <title>Calculador de temperatura</title>   
+</head>
+<body>
+    <div class="geral">
+        <div class="comeco">
+            <div class="inicio">
+                <h1 class="titulo">Calculador</h1>
+
+                <p class="aviso">*Insira a temperatura, apenas um que ele converte.</p>
+            <div class="inputs">
+
+                <h2 class="titulo">Conversor de Temperatura</h2>
+
+                <label class="lab">Temperatura em Celsius:</label> <br>
+                <input class="input" type="number" id="celsius" placeholder="°C"> <br>
+
+                <label class="lab">Temperatura em Fahrenheit:</label> <br>
+                <input class="input" type="number" id="fahrenheit" placeholder="°F"> <br>
+
+                <label class="lab">Temperatura em Kelvin:</label> <br>
+                <input class="input" type="number" id="kelvin" placeholder="K"> <br>
+
+                <button class="btn" onclick="converter()">Converter</button>
+
+                <div id="resultado"></div>
+
+            </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
